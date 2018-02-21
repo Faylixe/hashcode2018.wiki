@@ -1,4 +1,4 @@
-Welcome to the hashcode2018 wiki!
+# Google Hash Code 2018
 
 ## Slack webhook
 
