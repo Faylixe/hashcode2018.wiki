@@ -1,5 +1,10 @@
 # Google Hash Code 2018
 
+##
+
+- http://sametmax.com/remplacer-les-threads-avec-le-module-multiprocessing-en-python/
+- http://serge-sans-paille.github.io/pythran-stories/pythran-tutorial.html
+
 ## Test round
 
 ### A naive greedy approach
